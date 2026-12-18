@@ -1,0 +1,15 @@
+*.mdl
+*.wav
+*.mp3
+*.spr
+*.bsp
+*.wad
+*.tga
+*.bmp
+*.ztmp
+*.dll
+*.so
+*.exe
+*.amxx
+*.nav
+addons/amxmodx/logs/*.log

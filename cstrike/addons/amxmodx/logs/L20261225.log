@@ -24,3 +24,8 @@ L 12/25/2026 - 20:54:09: -------- Mapchange to de_dust2 --------
 L 12/25/2026 - 20:54:09: [cso_knives.amxx] [CSO Knives] Загружено ножей: 10
 L 12/25/2026 - 20:54:09: [cso_buymenu.amxx] [CSO BuyMenu] Загружено предметов: 26
 L 12/25/2026 - 20:54:14: [admin.amxx] Login: "admin<1><STEAM_0:0:607987020><>" became an admin (account "admin") (access "abcdefghijklmnopqrstu") (address "26.146.97.225")
+L 12/25/2026 - 21:03:26: -------- Mapchange to de_dust2 --------
+L 12/25/2026 - 21:03:26: [cso_knives.amxx] [CSO Knives] Загружено ножей: 10
+L 12/25/2026 - 21:03:26: [cso_buymenu.amxx] [CSO BuyMenu] Загружено предметов: 26
+L 12/25/2026 - 21:03:26: [admin.amxx] Login: "admin<1><STEAM_0:0:607987020><>" became an admin (account "admin") (access "abcdefghijklmnopqrstu") (address "26.146.97.225")
+L 12/25/2026 - 21:05:38: [plmenu.amxx] Cmd: "admin<1><STEAM_0:0:607987020><>" slay "admin<1><STEAM_0:0:607987020><>"

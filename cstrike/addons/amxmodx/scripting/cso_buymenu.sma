@@ -1,20 +1,19 @@
 /*
- * CSO BuyMenu v1.0 (ZP 4.3 / AMX Mod X 1.8.2)
- * Классическое меню закупки на кнопку B с 7 категориями:
- *   1. Пистолеты | 2. Дробовики | 3. Автоматы | 4. Винтовки
- *   5. Пулемёты  | 6. Обмундирование | 7. Ножи | 0. Выход
- * Использует ЕДИНУЮ систему денег ($) и уровней (1..60) из cso_money_lvl.sma (cso_core.inc).
+ * CSO BuyMenu v1.1 (ZP 4.3 / AMX Mod X 1.8.2)
+ * Перехват кнопки B через client_command() + register_clcmd("buy") + /buy + /shop + /b
+ * 7 категорий: Пистолеты, Дробовики, Автоматы, Винтовки, Пулемёты, Обмундирование, Ножи.
  */
 
 #include <amxmodx>
 #include <amxmisc>
 #include <cstrike>
 #include <fun>
+#include <hamsandwich>
 #include <zombieplague>
 #include <cso_core>
 
 #define PLUGIN  "CSO BuyMenu"
-#define VERSION "1.0.0"
+#define VERSION "1.1.0"
 #define AUTHOR  "cso_money"
 
 #define MAX_ITEMS 96
@@ -50,12 +49,38 @@ public plugin_init()
     cvar_buy_after_inf = register_cvar("cso_buymenu_after_infection", "1");
 
     register_clcmd("buy", "cmd_buymenu");
+    register_clcmd("buyequip", "cmd_buymenu");
     register_clcmd("say /buy", "cmd_buymenu");
     register_clcmd("say_team /buy", "cmd_buymenu");
     register_clcmd("say /shop", "cmd_buymenu");
     register_clcmd("say_team /shop", "cmd_buymenu");
+    register_clcmd("say /b", "cmd_buymenu");
+
+    RegisterHam(Ham_Spawn, "player", "fw_Spawn_Post", 1);
 
     load_buymenu_config();
+}
+
+/* Жёсткий перехват команды buy (работает даже если другой плагин слушает B) */
+public client_command(id)
+{
+    new szCmd[16];
+    read_argv(0, szCmd, charsmax(szCmd));
+
+    if (equal(szCmd, "buy") || equal(szCmd, "buyequip"))
+    {
+        cmd_buymenu(id);
+        return PLUGIN_HANDLED;
+    }
+    return PLUGIN_CONTINUE;
+}
+
+public fw_Spawn_Post(id)
+{
+    if (!is_user_alive(id) || zp_get_user_zombie(id))
+        return;
+
+    chat_print(id, "^x04[CSO]^x01 Магазин: ^x03B^x01 или ^x03/buy^x01 | Ножи (начало раунда): ^x03/knife");
 }
 
 /* --- Главное меню закупки (кнопка B) --- */

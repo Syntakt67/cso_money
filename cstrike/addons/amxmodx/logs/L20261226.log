@@ -1,0 +1,69 @@
+L 12/26/2026 - 00:09:23: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/26/2026 - 00:09:38: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_havana
+L 12/26/2026 - 00:11:33: -------- Mapchange to cs_havana --------
+L 12/26/2026 - 00:11:34: [cso_knives.amxx] [CSO Knives] Загружено ножей: 10
+L 12/26/2026 - 00:11:34: [cso_hmodels.amxx] [CSO HModels] Загружено моделей: 10
+L 12/26/2026 - 00:11:37: [cso_buymenu.amxx] [CSO BuyMenu] Загружено предметов: 26
+L 12/26/2026 - 00:29:37: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/26/2026 - 00:29:52: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_chateau
+L 12/26/2026 - 00:31:46: -------- Mapchange to de_chateau --------
+L 12/26/2026 - 00:31:46: [cso_knives.amxx] [CSO Knives] Загружено ножей: 10
+L 12/26/2026 - 00:31:46: [cso_hmodels.amxx] [CSO HModels] Загружено моделей: 10
+L 12/26/2026 - 00:31:47: [cso_buymenu.amxx] [CSO BuyMenu] Загружено предметов: 26
+L 12/26/2026 - 00:49:46: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/26/2026 - 00:50:01: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_aztec
+L 12/26/2026 - 00:51:55: -------- Mapchange to de_aztec --------
+L 12/26/2026 - 00:51:56: [cso_knives.amxx] [CSO Knives] Загружено ножей: 10
+L 12/26/2026 - 00:51:56: [cso_hmodels.amxx] [CSO HModels] Загружено моделей: 10
+L 12/26/2026 - 00:51:56: [cso_buymenu.amxx] [CSO BuyMenu] Загружено предметов: 26
+L 12/26/2026 - 01:09:56: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/26/2026 - 01:10:11: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be as_oilrig
+L 12/26/2026 - 01:11:20: -------- Mapchange to de_dust2 --------
+L 12/26/2026 - 01:11:20: [cso_knives.amxx] [CSO Knives] Загружено ножей: 10
+L 12/26/2026 - 01:11:20: [cso_hmodels.amxx] [CSO HModels] Загружено моделей: 10
+L 12/26/2026 - 01:11:21: [cso_buymenu.amxx] [CSO BuyMenu] Загружено предметов: 26
+L 12/26/2026 - 01:11:38: [admin.amxx] Login: "admin<1><STEAM_0:0:607987020><>" became an admin (account "admin") (access "abcdefghijklmnopqrstu") (address "26.146.97.225")
+L 12/26/2026 - 01:12:29: [admin.amxx] Login: "admin<2><STEAM_0:0:607987020><>" became an admin (account "admin") (access "abcdefghijklmnopqrstu") (address "26.146.97.225")
+L 12/26/2026 - 01:14:05: [admin.amxx] Login: "admin<3><STEAM_0:0:607987020><>" became an admin (account "admin") (access "abcdefghijklmnopqrstu") (address "26.146.97.225")
+L 12/26/2026 - 01:16:10: [plmenu.amxx] Cmd: "admin<3><STEAM_0:0:607987020><>" slay "admin<3><STEAM_0:0:607987020><>"
+L 12/26/2026 - 01:17:29: [admin.amxx] Login: "admin<4><STEAM_0:0:607987020><>" became an admin (account "admin") (access "abcdefghijklmnopqrstu") (address "26.146.97.225")
+L 12/26/2026 - 01:18:08: [plmenu.amxx] Cmd: "admin<4><STEAM_0:0:607987020><>" slay "admin<4><STEAM_0:0:607987020><>"
+L 12/26/2026 - 01:18:47: [plmenu.amxx] Cmd: "admin<4><STEAM_0:0:607987020><>" slay "admin<4><STEAM_0:0:607987020><>"
+L 12/26/2026 - 01:21:28: [plmenu.amxx] Cmd: "admin<4><STEAM_0:0:607987020><>" slay "admin<4><STEAM_0:0:607987020><>"
+L 12/26/2026 - 01:25:15: [plmenu.amxx] Cmd: "admin<4><STEAM_0:0:607987020><>" slay "admin<4><STEAM_0:0:607987020><>"
+L 12/26/2026 - 01:26:31: [plmenu.amxx] Cmd: "admin<4><STEAM_0:0:607987020><>" slay "admin<4><STEAM_0:0:607987020><>"
+L 12/26/2026 - 01:27:07: [plmenu.amxx] Cmd: "admin<4><STEAM_0:0:607987020><>" slay "admin<4><STEAM_0:0:607987020><>"
+L 12/26/2026 - 01:29:29: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/26/2026 - 01:29:44: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 12/26/2026 - 01:31:39: -------- Mapchange to de_airstrip --------
+L 12/26/2026 - 01:31:39: [cso_knives.amxx] [CSO Knives] Загружено ножей: 10
+L 12/26/2026 - 01:31:39: [cso_hmodels.amxx] [CSO HModels] Загружено моделей: 10
+L 12/26/2026 - 01:31:39: [cso_buymenu.amxx] [CSO BuyMenu] Загружено предметов: 26
+L 12/26/2026 - 01:36:15: -------- Mapchange to de_dust2 --------
+L 12/26/2026 - 01:36:15: [cso_knives.amxx] [CSO Knives] Загружено ножей: 10
+L 12/26/2026 - 01:36:15: [cso_hmodels.amxx] [CSO HModels] Загружено моделей: 10
+L 12/26/2026 - 01:36:15: [cso_buymenu.amxx] [CSO BuyMenu] Загружено предметов: 26
+L 12/26/2026 - 01:36:27: [admin.amxx] Login: "admin<1><STEAM_0:0:607987020><>" became an admin (account "admin") (access "abcdefghijklmnopqrstu") (address "26.146.97.225")
+L 12/26/2026 - 01:37:45: [plmenu.amxx] Cmd: "admin<1><STEAM_0:0:607987020><>" slay "admin<1><STEAM_0:0:607987020><>"
+L 12/26/2026 - 01:38:21: [plmenu.amxx] Cmd: "admin<1><STEAM_0:0:607987020><>" slay "admin<1><STEAM_0:0:607987020><>"
+L 12/26/2026 - 01:50:33: -------- Mapchange to de_dust2 --------
+L 12/26/2026 - 01:50:33: [cso_knives.amxx] [CSO Knives] Загружено ножей: 10
+L 12/26/2026 - 01:50:33: [cso_hmodels.amxx] [CSO HModels] Загружено моделей: 10
+L 12/26/2026 - 01:50:34: [cso_buymenu.amxx] [CSO BuyMenu] Загружено предметов: 26
+L 12/26/2026 - 01:50:48: [admin.amxx] Login: "admin<11><STEAM_0:0:607987020><>" became an admin (account "admin") (access "abcdefghijklmnopqrstu") (address "26.146.97.225")
+L 12/26/2026 - 01:51:30: [admin.amxx] Login: "admin<12><STEAM_0:0:607987020><>" became an admin (account "admin") (access "abcdefghijklmnopqrstu") (address "26.146.97.225")
+L 12/26/2026 - 01:51:50: [plmenu.amxx] Cmd: "admin<12><STEAM_0:0:607987020><>" slay "[E-BOT] ez ultra (100)<1><BOT><>"
+L 12/26/2026 - 01:51:50: [plmenu.amxx] Cmd: "admin<12><STEAM_0:0:607987020><>" slay "[E-BOT] sirius (100)<2><BOT><>"
+L 12/26/2026 - 01:51:50: [plmenu.amxx] Cmd: "admin<12><STEAM_0:0:607987020><>" slay "[E-BOT] -->dust spark_3605--> (<3><BOT><>"
+L 12/26/2026 - 01:51:51: [plmenu.amxx] Cmd: "admin<12><STEAM_0:0:607987020><>" slay "[E-BOT] -->orion panther--> (10<4><BOT><>"
+L 12/26/2026 - 01:51:51: [plmenu.amxx] Cmd: "admin<12><STEAM_0:0:607987020><>" slay "[E-BOT] hero nexus (100)<5><BOT><>"
+L 12/26/2026 - 01:51:52: [plmenu.amxx] Cmd: "admin<12><STEAM_0:0:607987020><>" slay "[E-BOT] Last_777 (100)<6><BOT><>"
+L 12/26/2026 - 01:51:52: [plmenu.amxx] Cmd: "admin<12><STEAM_0:0:607987020><>" slay "[E-BOT] ember soup (100)<7><BOT><>"
+L 12/26/2026 - 01:51:53: [plmenu.amxx] Cmd: "admin<12><STEAM_0:0:607987020><>" slay "[E-BOT] wind (100)<8><BOT><>"
+L 12/26/2026 - 01:51:54: [plmenu.amxx] Cmd: "admin<12><STEAM_0:0:607987020><>" slay "[E-BOT] python og666 (100)<9><BOT><>"
+L 12/26/2026 - 01:51:54: [plmenu.amxx] Cmd: "admin<12><STEAM_0:0:607987020><>" slay "[E-BOT] Skin_69 (100)<10><BOT><>"
+L 12/26/2026 - 01:55:59: -------- Mapchange to de_dust2 --------
+L 12/26/2026 - 01:55:59: [cso_knives.amxx] [CSO Knives] Загружено ножей: 10
+L 12/26/2026 - 01:55:59: [cso_hmodels.amxx] [CSO HModels] Загружено моделей: 10
+L 12/26/2026 - 01:55:59: [cso_buymenu.amxx] [CSO BuyMenu] Загружено предметов: 26
+L 12/26/2026 - 01:56:15: [admin.amxx] Login: "admin<11><STEAM_0:0:607987020><>" became an admin (account "admin") (access "abcdefghijklmnopqrstu") (address "26.146.97.225")

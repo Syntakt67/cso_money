@@ -23,7 +23,7 @@
 #include <cso_core>
 
 #define PLUGIN  "CSO Knives"
-#define VERSION "2.0.0"
+#define VERSION "2.1.0"
 #define AUTHOR  "cso_money"
 
 #if !defined MAX_PLAYERS
@@ -72,12 +72,19 @@ new cvar_choose_time;
 new cvar_exec_chance;
 new cvar_fly_speed;
 
+new const SND_CHAINSAW_DEPLOY[] = "cso_knives/chainsaw_deploy.wav";
+new const SND_CHAINSAW_HIT[]    = "cso_knives/chainsaw_hit.wav";
+new bool:g_HasChainsawDeploy;
+new bool:g_HasChainsawHit;
+
 public plugin_precache()
 {
     load_knives_config();
 
     precache_model(DEFAULT_V_MODEL);
     precache_model(DEFAULT_P_MODEL);
+    if (file_exists("sound/cso_knives/chainsaw_deploy.wav")) { precache_sound(SND_CHAINSAW_DEPLOY); g_HasChainsawDeploy = true; }
+    if (file_exists("sound/cso_knives/chainsaw_hit.wav"))    { precache_sound(SND_CHAINSAW_HIT);    g_HasChainsawHit = true; }
 
     for (new i = 0; i < g_KnifeCount; i++)
     {
@@ -175,6 +182,8 @@ public fw_Spawn_Post(id)
     if (!zp_get_user_zombie(id))
     {
         apply_knife_stats(id);
+    if (g_HasChainsawDeploy && g_UserKnife[id] >= 0 && containi(g_KnifeVModel[g_UserKnife[id]], "knife6") != -1)
+        emit_sound(id, CHAN_WEAPON, SND_CHAINSAW_DEPLOY, 0.9, ATTN_NORM, 0, PITCH_NORM);
         if (get_user_weapon(id) == CSW_KNIFE)
             apply_knife_models(id);
     }
@@ -195,6 +204,8 @@ public ev_CurWeapon(id)
 
     apply_knife_models(id);
     apply_knife_stats(id);
+    if (g_HasChainsawDeploy && g_UserKnife[id] >= 0 && containi(g_KnifeVModel[g_UserKnife[id]], "knife6") != -1)
+        emit_sound(id, CHAN_WEAPON, SND_CHAINSAW_DEPLOY, 0.9, ATTN_NORM, 0, PITCH_NORM);
 }
 
 /* --- Меню ножей --- */
@@ -297,6 +308,8 @@ public handler_knife_menu(id, menu, item)
     {
         apply_knife_models(id);
         apply_knife_stats(id);
+    if (g_HasChainsawDeploy && g_UserKnife[id] >= 0 && containi(g_KnifeVModel[g_UserKnife[id]], "knife6") != -1)
+        emit_sound(id, CHAN_WEAPON, SND_CHAINSAW_DEPLOY, 0.9, ATTN_NORM, 0, PITCH_NORM);
     }
     return PLUGIN_HANDLED;
 }
@@ -316,6 +329,7 @@ public fw_TakeDamage_Pre(victim, inflictor, attacker, Float:damage, damagebits)
     new iKnife = g_UserKnife[attacker];
     if (iKnife < 0 || iKnife >= g_KnifeCount)
         return HAM_IGNORED;
+
 
     new bool:bRightClick = bool:(pev(attacker, pev_button) & IN_ATTACK2);
     new Float:fNewDmg = bRightClick ? g_KnifeDmgPKM[iKnife] : g_KnifeDmgLKM[iKnife];
@@ -343,6 +357,9 @@ public fw_TakeDamage_Post(victim, inflictor, attacker, Float:damage, damagebits)
     new iKnife = g_UserKnife[attacker];
     if (iKnife < 0 || iKnife >= g_KnifeCount)
         return HAM_IGNORED;
+    if (g_HasChainsawHit && containi(g_KnifeVModel[iKnife], "knife6") != -1)
+        emit_sound(attacker, CHAN_WEAPON, SND_CHAINSAW_HIT, 1.0, ATTN_NORM, 0, PITCH_NORM);
+
 
     new bool:bRightClick = bool:(pev(attacker, pev_button) & IN_ATTACK2);
 

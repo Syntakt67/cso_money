@@ -1,0 +1,1 @@
+start hlds.exe -nomaster -game cstrike -console -port 27015 -noipx

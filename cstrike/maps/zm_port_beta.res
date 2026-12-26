@@ -1,0 +1,10 @@
+gfx/env/mon_sky_up.tga
+gfx/env/mon_sky_dn.tga
+gfx/env/mon_sky_lf.tga
+gfx/env/mon_sky_rt.tga
+gfx/env/mon_sky_ft.tga
+gfx/env/mon_sky_bk.tga
+sound/csoporthiu/csoporthiu.wav
+sprites/glow01.spr
+sound/csoporthiu/csosawhiu.wav
+models/csoporthiu/csobudyhiu.mdl

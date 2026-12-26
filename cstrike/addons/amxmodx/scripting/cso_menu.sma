@@ -17,7 +17,7 @@
 #include <cso_core>
 
 #define PLUGIN  "CSO Server Menu"
-#define VERSION "1.1.0"
+#define VERSION "1.2.0"
 #define AUTHOR  "cso_money"
 
 #if !defined MAX_PLAYERS
@@ -94,7 +94,8 @@ public cmd_main_menu(id)
     menu_additem(iMenu, "Застрял \w(/unstuck)", "3");
     menu_additem(iMenu, "Личное меню \w(3D вид, паутинка, граб)", "4");
     menu_additem(iMenu, "Перевод денег \y($)", "5");
-    menu_additem(iMenu, "Меню привилегий \w(+ Admin меню)", "6");
+    menu_additem(iMenu, "Меню привилегий \w(+ Admin / Оружия)", "6");
+    menu_additem(iMenu, "\yВозродиться \w(Человек 10000$ / Зомби 0$)", "7");
 
     menu_setprop(iMenu, MPROP_EXITNAME, "Выход");
     menu_display(id, iMenu, 0);
@@ -129,6 +130,7 @@ public handler_main_menu(id, menu, item)
         case 4: open_personal_menu(id);
         case 5: open_transfer_players(id);
         case 6: open_priv_menu(id);
+        case 7: open_respawn_menu(id);
     }
     return PLUGIN_HANDLED;
 }
@@ -330,6 +332,9 @@ stock open_priv_menu(id)
 
     new iMenu = menu_create(szTitle, "handler_priv_menu");
 
+    if (cso_get_priv(id) >= CSO_PRIV_VIP)
+        menu_additem(iMenu, "\yОружия привилегий \w(VIP/ADMIN/GOLD/БОСС/LORD/СОЗД.)", "PGUNS");
+
     if (cso_has_admin_menu(id))
     {
         menu_additem(iMenu, "\rZP Админ-меню \w(Зомби/Человек/Режимы)", "ZPA");
@@ -364,6 +369,11 @@ public handler_priv_menu(id, menu, item)
     menu_item_getinfo(menu, item, iAccess, szInfo, charsmax(szInfo), _, _, iCb);
     menu_destroy(menu);
 
+    if (equal(szInfo, "PGUNS"))
+    {
+        client_cmd(id, "say /privguns");
+        return PLUGIN_HANDLED;
+    }
     if (equal(szInfo, "ZPA"))
     {
         cmd_zp_admin_menu(id);
@@ -632,4 +642,55 @@ stock chat_print(id, const fmt[], any:...)
     write_byte(id);
     write_string(szMsg);
     message_end();
+}
+
+
+/* --- Возродиться (Человек 10000$ / Зомби 0$) --- */
+stock open_respawn_menu(id)
+{
+    if (is_user_alive(id))
+    {
+        chat_print(id, "^x04[CSO]^x01 Ты уже жив!");
+        return;
+    }
+
+    new iMenu = menu_create("\yВозродиться \w[\rCSO\w]", "handler_respawn_menu");
+    menu_additem(iMenu, "За \yЧеловека \w[$ 10000]", "HUM");
+    menu_additem(iMenu, "За \rЗомби \w[$ 0 — бесплатно]", "ZM");
+    menu_setprop(iMenu, MPROP_EXITNAME, "Выход");
+    menu_display(id, iMenu, 0);
+}
+
+public handler_respawn_menu(id, menu, item)
+{
+    if (item == MENU_EXIT)
+    {
+        menu_destroy(menu);
+        return PLUGIN_HANDLED;
+    }
+
+    new szInfo[8], iAcc, iCb;
+    menu_item_getinfo(menu, item, iAcc, szInfo, charsmax(szInfo), _, _, iCb);
+    menu_destroy(menu);
+
+    if (!is_user_connected(id) || is_user_alive(id))
+        return PLUGIN_HANDLED;
+
+    if (equal(szInfo, "HUM"))
+    {
+        if (cso_get_money(id) < 10000)
+        {
+            chat_print(id, "^x04[CSO]^x01 Нужно ^x03$ 10000^x01 для возрождения за человека!");
+            return PLUGIN_HANDLED;
+        }
+        cso_add_money(id, -10000);
+        zp_respawn_user(id, ZP_TEAM_HUMAN);
+        chat_print(id, "^x04[CSO]^x01 Вы возродились за ^x04Человека^x01 (-$ 10000).");
+    }
+    else if (equal(szInfo, "ZM"))
+    {
+        zp_respawn_user(id, ZP_TEAM_ZOMBIE);
+        chat_print(id, "^x04[CSO]^x01 Вы возродились за ^x03Зомби^x01 (бесплатно).");
+    }
+    return PLUGIN_HANDLED;
 }

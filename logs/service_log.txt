@@ -1,0 +1,8 @@
+04/16/11 23:30:25 : Failed to load Steam Service (3)
+04/16/11 23:30:25 : ServiceStart: failed to start (1060)
+08/01/11 18:38:10 : Failed to load Steam Service (3)
+08/01/11 18:38:10 : ServiceStart: failed to start (1060)
+08/01/11 18:40:34 : Failed to load Steam Service (3)
+08/01/11 18:40:34 : ServiceStart: failed to start (1060)
+08/01/11 18:41:43 : Failed to load Steam Service (3)
+08/01/11 18:41:43 : ServiceStart: failed to start (1060)

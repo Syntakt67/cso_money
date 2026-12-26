@@ -23,7 +23,7 @@
 #include <cso_core>
 
 #define PLUGIN  "CSO Knives"
-#define VERSION "2.1.0"
+#define VERSION "2.2.0"
 #define AUTHOR  "cso_money"
 
 #if !defined MAX_PLAYERS
@@ -76,6 +76,7 @@ new const SND_CHAINSAW_DEPLOY[] = "cso_knives/chainsaw_deploy.wav";
 new const SND_CHAINSAW_HIT[]    = "cso_knives/chainsaw_hit.wav";
 new bool:g_HasChainsawDeploy;
 new bool:g_HasChainsawHit;
+new Float:g_ChainsawNextSnd[MAX_PLAYERS + 1];
 
 public plugin_precache()
 {
@@ -121,6 +122,8 @@ public plugin_init()
     RegisterHam(Ham_TakeDamage, "player", "fw_TakeDamage_Pre", 0);
     RegisterHam(Ham_TakeDamage, "player", "fw_TakeDamage_Post", 1);
     RegisterHam(Ham_Killed, "player", "fw_Killed_Post", 1);
+    RegisterHam(Ham_Weapon_PrimaryAttack, "weapon_knife", "fw_KnifeSwing_Post", 1);
+    RegisterHam(Ham_Weapon_SecondaryAttack, "weapon_knife", "fw_KnifeSwing_Post", 1);
 
     register_forward(FM_PlayerPreThink, "fw_PlayerPreThink");
 }
@@ -666,4 +669,27 @@ stock chat_print(id, const fmt[], any:...)
     write_byte(id);
     write_string(szMsg);
     message_end();
+}
+
+
+public fw_KnifeSwing_Post(ent)
+{
+    if (!g_HasChainsawHit || !pev_valid(ent))
+        return HAM_IGNORED;
+
+    new id = get_pdata_cbase(ent, 41, 4);
+    if (id < 1 || id > MAX_PLAYERS || !is_user_alive(id) || zp_get_user_zombie(id))
+        return HAM_IGNORED;
+
+    new iKnife = g_UserKnife[id];
+    if (iKnife >= 0 && iKnife < g_KnifeCount && containi(g_KnifeVModel[iKnife], "knife6") != -1)
+    {
+        new Float:fNow = get_gametime();
+        if (fNow >= g_ChainsawNextSnd[id])
+        {
+            emit_sound(id, CHAN_WEAPON, SND_CHAINSAW_HIT, 1.0, ATTN_NORM, 0, PITCH_NORM);
+            g_ChainsawNextSnd[id] = fNow + 0.45;
+        }
+    }
+    return HAM_IGNORED;
 }

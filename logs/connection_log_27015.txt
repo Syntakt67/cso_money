@@ -1,0 +1,48 @@
+
+
+[2011-04-16 23:30:24][0,0] : Log session started
+[2011-04-16 23:30:24][0,0] : SetSteamID( [A:1:0:0] )
+[2011-04-16 23:30:24][1,2] : Connect() starting connection (eNetQOSLevelLow, 208.111.158.52:27017, UDP)
+[2011-04-16 23:30:24][1,0] : Log session ended
+
+
+[2011-04-16 23:30:25][0,0] : Log session started
+[2011-04-16 23:30:25][0,0] : SetSteamID( [A:1:0:0] )
+[2011-04-16 23:30:25][1,2] : Connect() starting connection (eNetQOSLevelLow, 72.165.61.185:27017, UDP)
+[2011-04-16 23:30:30][1,2] : ConnectFailed('Connection Failed') (72.165.61.185:27017, UDP)
+[2011-04-16 23:30:30][0,0] : StartAutoReconnect() will start in 6 seconds
+[2011-04-16 23:30:36][1,6] : Connect() starting connection (eNetQOSLevelMedium, 72.165.61.185:27017, UDP)
+[2011-04-16 23:30:41][1,6] : ConnectFailed('Connection Failed') (72.165.61.185:27017, UDP)
+[2011-04-16 23:30:41][0,0] : StartAutoReconnect() will start in 3 seconds
+[2011-04-16 23:30:44][1,8] : Connect() starting connection (eNetQOSLevelMedium, 72.165.61.185:27017, UDP)
+[2011-04-16 23:30:49][1,8] : ConnectFailed('Connection Failed') (72.165.61.185:27017, UDP)
+[2011-04-16 23:30:49][0,0] : StartAutoReconnect() will start in 6 seconds
+[2011-04-16 23:30:55][1,10] : Connect() starting connection (eNetQOSLevelMedium, 72.165.61.185:27017, UDP)
+[2011-04-16 23:31:00][1,10] : ConnectFailed('Connection Failed') (72.165.61.185:27017, UDP)
+[2011-04-16 23:31:00][0,0] : StartAutoReconnect() will start in 9 seconds
+[2011-04-16 23:31:09][1,11] : Connect() starting connection (eNetQOSLevelMedium, 72.165.61.185:27017, TCP)
+[2011-04-16 23:31:10][1,11] : ConnectionCompleted() (72.165.61.185:27017, TCP)
+[2011-04-16 23:31:10][1,11] : RecvMsgClientLogOnResponse() : 'OK'
+[2011-04-16 23:31:31][3,11] : LogOff()
+[2011-04-16 23:31:31][2,11] : AsyncDisconnect()
+[2011-04-16 23:31:31][2,0] : Log session ended
+
+
+[2011-08-01 18:38:10][0,0] : Log session started
+[2011-08-01 18:38:10][0,0] : SetSteamID( [A:1:0:0] )
+[2011-08-01 18:38:10][1,2] : Connect() starting connection (eNetQOSLevelLow, 69.28.145.172:27017, UDP)
+[2011-08-01 18:38:15][1,2] : ConnectFailed('Connection Failed') (69.28.145.172:27017, UDP)
+[2011-08-01 18:38:15][0,0] : StartAutoReconnect() will start in 7 seconds
+[2011-08-01 18:38:19][0,0] : Log session ended
+
+
+[2011-08-01 18:40:34][0,0] : Log session started
+[2011-08-01 18:40:34][0,0] : SetSteamID( [A:1:0:0] )
+[2011-08-01 18:40:34][1,2] : Connect() starting connection (eNetQOSLevelLow, 68.142.83.180:27017, UDP)
+[2011-08-01 18:40:38][1,0] : Log session ended
+
+
+[2011-08-01 18:41:43][0,0] : Log session started
+[2011-08-01 18:41:43][0,0] : SetSteamID( [A:1:0:0] )
+[2011-08-01 18:41:43][1,2] : Connect() starting connection (eNetQOSLevelLow, 68.142.116.179:27017, UDP)
+[2011-08-01 18:41:46][1,0] : Log session ended

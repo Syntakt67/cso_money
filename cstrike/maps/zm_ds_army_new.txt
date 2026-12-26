@@ -1,0 +1,14 @@
+// overview description file for zm_ds_army_new.bsp
+
+global 
+{
+	ZOOM	4.23
+	ORIGIN	-21.00 	-6.00	273.50
+	ROTATED	0
+}
+
+layer 
+{
+	IMAGE	"overviews/zm_ds_army_new.bmp"
+	HEIGHT	-63.00
+}

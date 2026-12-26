@@ -13,7 +13,7 @@
 #include <cso_core>
 
 #define PLUGIN  "CSO Money + LVL Core"
-#define VERSION "1.0.0"
+#define VERSION "1.2.0"
 #define AUTHOR  "cso_money"
 
 #if !defined MAX_PLAYERS
@@ -46,6 +46,9 @@ new g_Vault = INVALID_HANDLE;
 new g_FwdLevelUp;
 new g_MsgSayText;
 new g_HudSync;
+new g_HudMoneySync;
+new g_MsgHideWeapon;
+#define HIDEHUD_MONEY (1<<5)
 
 /* --- Cvars --- */
 new cvar_max_level, cvar_xp_base, cvar_xp_step;
@@ -68,6 +71,9 @@ public plugin_init()
 
     g_MsgSayText = get_user_msgid("SayText");
     g_HudSync = CreateHudSyncObj();
+    g_HudMoneySync = CreateHudSyncObj();
+    g_MsgHideWeapon = get_user_msgid("HideWeapon");
+    register_event("ResetHUD", "ev_ResetHUD", "be");
 
     /* Основные настройки уровней и наград */
     cvar_max_level      = register_cvar("cso_max_level", "60");
@@ -395,6 +401,12 @@ public task_hud(taskid)
             g_Money[iTarget], iLimit, g_Level[iTarget], iMaxLvl,
             g_XP[iTarget], get_xp_needed(g_Level[iTarget]), g_PrivNames[iPriv]);
     }
+
+    /* Крупный жирный DHUD-баланс в правом нижнем углу (вместо скрытых $16000) */
+    hide_cs_money(id);
+    new szMoneyText[32];
+    formatex(szMoneyText, charsmax(szMoneyText), "$ %d", g_Money[iTarget]);
+    send_dhud_money(id, szMoneyText, 0, 255, 100, 0.81, 0.90, 1.25);
 }
 
 /* --- Внутренняя логика --- */
@@ -424,6 +436,20 @@ stock sync_cs_money(id)
 
     /* В классическом HLDS 1.8.2 клиентский счётчик ограничен 16000$ */
     cs_set_user_money(id, clamp(g_Money[id], 0, 16000), 0);
+    hide_cs_money(id);
+}
+
+public ev_ResetHUD(id)
+{
+    if (is_user_connected(id))
+        hide_cs_money(id);
+}
+
+stock hide_cs_money(id)
+{
+    message_begin(MSG_ONE_UNRELIABLE, g_MsgHideWeapon, _, id);
+    write_byte(HIDEHUD_MONEY);
+    message_end();
 }
 
 stock set_money(id, amount)
@@ -545,3 +571,22 @@ public native_get_max_jumps(plugin, params)     return get_pcvar_num(cvar_jumps[
 public native_get_hook_limit(plugin, params)    return get_pcvar_num(cvar_hook[get_user_priv(get_param(1))]);
 public native_get_grab_limit(plugin, params)    return get_pcvar_num(cvar_grab[get_user_priv(get_param(1))]);
 public native_has_admin_menu(plugin, params)    return get_pcvar_num(cvar_amxmenu[get_user_priv(get_param(1))]);
+
+
+/* --- Крупный DHUD без внешних .inc (AMX Mod X 1.8.2) --- */
+stock send_dhud_money(id, const szMsg[], r, g, b, Float:x, Float:y, Float:holdtime)
+{
+    message_begin(MSG_ONE_UNRELIABLE, SVC_DIRECTOR, _, id);
+    write_byte(strlen(szMsg) + 31);
+    write_byte(DRC_CMD_MESSAGE);
+    write_byte(0); // effect
+    write_long(b + (g << 8) + (r << 16));
+    write_long(_:x);
+    write_long(_:y);
+    write_long(_:0.0);
+    write_long(_:0.0);
+    write_long(_:holdtime);
+    write_long(_:0.0);
+    write_string(szMsg);
+    message_end();
+}

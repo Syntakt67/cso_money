@@ -67,3 +67,51 @@ L 12/26/2026 - 01:55:59: [cso_knives.amxx] [CSO Knives] Загружено но�
 L 12/26/2026 - 01:55:59: [cso_hmodels.amxx] [CSO HModels] Загружено моделей: 10
 L 12/26/2026 - 01:55:59: [cso_buymenu.amxx] [CSO BuyMenu] Загружено предметов: 26
 L 12/26/2026 - 01:56:15: [admin.amxx] Login: "admin<11><STEAM_0:0:607987020><>" became an admin (account "admin") (access "abcdefghijklmnopqrstu") (address "26.146.97.225")
+L 12/26/2026 - 02:06:52: -------- Mapchange to zm_dust_world --------
+L 12/26/2026 - 02:06:52: [cso_knives.amxx] [CSO Knives] Загружено ножей: 10
+L 12/26/2026 - 02:06:52: [cso_hmodels.amxx] [CSO HModels] Загружено моделей: 10
+L 12/26/2026 - 02:06:52: [cso_buymenu.amxx] [CSO BuyMenu] Загружено предметов: 26
+L 12/26/2026 - 02:07:06: [admin.amxx] Login: "admin<11><STEAM_0:0:607987020><>" became an admin (account "admin") (access "abcdefghijklmnopqrstu") (address "26.146.97.225")
+L 12/26/2026 - 02:10:07: -------- Mapchange to zm_dust_world --------
+L 12/26/2026 - 02:10:07: [cso_knives.amxx] [CSO Knives] Загружено ножей: 10
+L 12/26/2026 - 02:10:07: [cso_hmodels.amxx] [CSO HModels] Загружено моделей: 10
+L 12/26/2026 - 02:10:08: [cso_buymenu.amxx] [CSO BuyMenu] Загружено предметов: 26
+L 12/26/2026 - 02:10:15: [admin.amxx] Login: "admin<6><STEAM_0:0:607987020><>" became an admin (account "admin") (access "abcdefghijklmnopqrstu") (address "26.146.97.225")
+L 12/26/2026 - 02:10:45: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] fPS (100)<1><BOT><>"
+L 12/26/2026 - 02:10:45: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] banane (100)<2><BOT><>"
+L 12/26/2026 - 02:10:45: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] big moon (100)<3><BOT><>"
+L 12/26/2026 - 02:10:45: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] VEGA (100)<4><BOT><>"
+L 12/26/2026 - 02:10:47: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] toast (100)<7><BOT><>"
+L 12/26/2026 - 02:10:48: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] bomb_heart (100)<8><BOT><>"
+L 12/26/2026 - 02:10:48: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] spark dog (100)<9><BOT><>"
+L 12/26/2026 - 02:10:48: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] runtime altair (100)<10><BOT><>"
+L 12/26/2026 - 02:10:48: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] pixel (100)<11><BOT><>"
+L 12/26/2026 - 02:10:53: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] patos ghost (100)<5><BOT><>"
+L 12/26/2026 - 02:10:53: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "admin<6><STEAM_0:0:607987020><>"
+L 12/26/2026 - 02:13:14: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] fPS (100)<1><BOT><>"
+L 12/26/2026 - 02:13:14: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] banane (100)<2><BOT><>"
+L 12/26/2026 - 02:13:14: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] big moon (100)<3><BOT><>"
+L 12/26/2026 - 02:13:14: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] VEGA (100)<4><BOT><>"
+L 12/26/2026 - 02:13:15: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] patos ghost (100)<5><BOT><>"
+L 12/26/2026 - 02:13:16: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] toast (100)<7><BOT><>"
+L 12/26/2026 - 02:13:16: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] bomb_heart (100)<8><BOT><>"
+L 12/26/2026 - 02:13:17: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] spark dog (100)<9><BOT><>"
+L 12/26/2026 - 02:13:17: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] runtime altair (100)<10><BOT><>"
+L 12/26/2026 - 02:13:17: [plmenu.amxx] Cmd: "admin<6><STEAM_0:0:607987020><>" slay "[E-BOT] pixel (100)<11><BOT><>"
+L 12/26/2026 - 02:15:13: [admin.amxx] Login: "admin<12><STEAM_0:0:607987020><>" became an admin (account "admin") (access "abcdefghijklmnopqrstu") (address "26.146.97.225")
+L 12/26/2026 - 07:07:58: -------- Mapchange to zm_dust_world --------
+L 12/26/2026 - 07:07:58: [cso_buymenu.amxx] [CSO BuyMenu] Загружено предметов: 51
+L 12/26/2026 - 07:07:59: [cso_knives.amxx] [CSO Knives] Загружено ножей: 10
+L 12/26/2026 - 07:07:59: [cso_hmodels.amxx] [CSO HModels] Загружено моделей: 10
+L 12/26/2026 - 07:08:44: [admin.amxx] Login: "admin<11><STEAM_0:0:607987020><>" became an admin (account "admin") (access "abcdefghijklmnopqrstu") (address "26.146.97.225")
+L 12/26/2026 - 07:09:23: [plmenu.amxx] Cmd: "admin<11><STEAM_0:0:607987020><>" slay "[E-BOT] tornado zenith (100)<6><BOT><>"
+L 12/26/2026 - 07:20:07: -------- Mapchange to zm_dust_world --------
+L 12/26/2026 - 07:20:08: [cso_buymenu.amxx] [CSO BuyMenu] Загружено предметов: 51
+L 12/26/2026 - 07:20:08: [cso_knives.amxx] [CSO Knives] Загружено ножей: 10
+L 12/26/2026 - 07:20:08: [cso_hmodels.amxx] [CSO HModels] Загружено моделей: 10
+L 12/26/2026 - 07:20:20: [admin.amxx] Login: "admin<11><STEAM_0:0:607987020><>" became an admin (account "admin") (access "abcdefghijklmnopqrstu") (address "26.146.97.225")
+L 12/26/2026 - 07:21:00: [admin.amxx] Login: "admin<12><STEAM_0:0:607987020><>" became an admin (account "admin") (access "abcdefghijklmnopqrstu") (address "26.146.97.225")
+L 12/26/2026 - 07:24:51: [plmenu.amxx] Cmd: "admin<12><STEAM_0:0:607987020><>" slay "[E-BOT] manual storm (100)<1><BOT><>"
+L 12/26/2026 - 07:24:52: [plmenu.amxx] Cmd: "admin<12><STEAM_0:0:607987020><>" slay "[E-BOT] dust777 (100)<2><BOT><>"
+L 12/26/2026 - 07:24:52: [plmenu.amxx] Cmd: "admin<12><STEAM_0:0:607987020><>" slay "[E-BOT] Fisher Static (100)<3><BOT><>"
+L 12/26/2026 - 07:24:52: [plmenu.amxx] Cmd: "admin<12><STEAM_0:0:607987020><>" slay "[E-BOT] XxkernelXx (100)<4><BOT><>"
